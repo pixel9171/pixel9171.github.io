@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>势如水火_校园H1v1_校园言情小说</title>
+<meta name="description" content="势如水火校园H1v1是一家专注于校园言情H1v1小说分享的品牌站点，收录势如水火校园H1v1章节更新、人物设定与读者评论。">
+<meta name="keywords" content="势如水火,校园H1v1,校园言情,势如水火校园H1v1,小说">
+<link rel="canonical" href="https://www.srsh-campus.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "势如水火",
+  "alternateName": "势如水火校园H1v1",
+  "url": "https://www.srsh-campus.example/",
+  "description": "势如水火校园H1v1品牌站，专注校园言情H1v1小说分享与章节更新。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.srsh-campus.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+  :root{
+    --brand:#7a3b8f;
+    --brand-2:#b04fc4;
+    --brand-soft:#f3e8f8;
+    --accent:#e0578a;
+    --ink:#231a2b;
+    --ink-2:#4a3d55;
+    --muted:#7b7088;
+    --line:#e6dcee;
+    --bg:#fbf8fd;
+    --card:#ffffff;
+    --shadow:0 10px 30px rgba(80,40,110,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.6vw,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:inherit;text-decoration:none;}
+  h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.5px;}
+  h2{font-size:clamp(1.4rem,3.2vw,2rem);}
+  h3{font-size:clamp(1.1rem,2.2vw,1.3rem);}
+  p{margin:0 0 1em;}
+  .wrap{width:min(1180px,92vw);margin-inline:auto;}
+  section{padding:clamp(2.4rem,5vw,4.2rem) 0;}
+
+  /* 顶部 */
+  .topbar{
+    position:sticky;top:0;z-index:60;
+    background:rgba(251,248,253,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{
+    display:flex;align-items:center;gap:1rem;
+    min-height:66px;
+  }
+  .logo{
+    font-weight:800;font-size:1.25rem;color:var(--brand);
+    letter-spacing:2px;white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  .nav-links{
+    display:flex;gap:.35rem;margin-left:auto;align-items:center;
+  }
+  .nav-links a{
+    padding:.5rem .78rem;border-radius:10px;
+    font-size:.94rem;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{
+    background:var(--brand-soft);color:var(--brand);outline:none;
+  }
+  .burger{
+    display:none;margin-left:auto;
+    width:44px;height:44px;border-radius:12px;
+    border:1px solid var(--line);background:#fff;color:var(--brand);
+    font-size:1.3rem;line-height:1;cursor:pointer;
+  }
+  .burger:hover{background:var(--brand-soft);}
+
+  /* Hero */
+  .hero{
+    padding:clamp(2.6rem,6vw,5rem) 0 clamp(2rem,4vw,3rem);
+    background:
+      radial-gradient(1000px 460px at 88% -10%,#f8e3ff 0%,transparent 60%),
+      radial-gradient(700px 400px at 4% 110%,#ffe6ef 0%,transparent 62%);
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);
+    align-items:center;
+  }
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;
+    color:var(--brand);background:var(--brand-soft);
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  h1{
+    font-size:clamp(1.9rem,5vw,3.1rem);
+    color:var(--ink);
+    margin-bottom:.5em;
+  }
+  h1 em{font-style:normal;color:var(--brand);}
+  .hero p.lead{color:var(--ink-2);font-size:1.05rem;max-width:52ch;}
+  .btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    padding:.72rem 1.35rem;border-radius:999px;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;font-family:inherit;
+    transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(128,60,160,.28);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(128,60,160,.34);}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--ink-2);}
+  .btn-ghost:hover{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);}
+  .hero-art{
+    border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+    border:1px solid var(--line);background:#fff;
+    aspect-ratio:4/3;
+  }
+  .hero-art img{width:100%;height:100%;object-fit:cover;}
+
+  /* 数据条 */
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+    margin-top:2.4rem;
+  }
+  .stat{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.1rem 1.2rem;text-align:center;
+  }
+  .stat b{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:var(--brand);}
+  .stat span{font-size:.85rem;color:var(--muted);}
+
+  /* 通用标题区 */
+  .sec-head{max-width:64ch;margin-bottom:2rem;}
+  .sec-head p{color:var(--muted);}
+  .sec-tag{font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;}
+
+  /* 栏目卡片 */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.5rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dcc6ea;}
+  .card h3{color:var(--brand);}
+  .card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0;}
+  .card .ico{
+    width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+    background:var(--brand-soft);color:var(--brand);font-size:1.3rem;margin-bottom:.9rem;
+  }
+
+  /* 章节列表 */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+    margin-bottom:1.4rem;
+  }
+  .search-input{
+    flex:1 1 240px;min-width:0;
+    padding:.65rem 1rem;border-radius:12px;border:1px solid var(--line);
+    background:#fff;font-size:.95rem;font-family:inherit;color:var(--ink);
+  }
+  .search-input:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand);}
+  .chip{
+    padding:.45rem .95rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+    background:#fff;border:1px solid var(--line);color:var(--ink-2);
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .chip:hover{background:var(--brand-soft);}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+  .chapter-list{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;
+  }
+  .chapter{
+    background:#fff;border:1px solid var(--line);border-radius:14px;
+    padding:1.1rem 1.2rem;transition:box-shadow .2s,border-color .2s;
+  }
+  .chapter:hover{border-color:#dcc6ea;box-shadow:0 8px 20px rgba(80,40,110,.08);}
+  .chapter .no{
+    font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:1px;
+  }
+  .chapter h3{margin:.3rem 0 .45rem;font-size:1.02rem;}
+  .chapter p{font-size:.9rem;color:var(--muted);margin:0 0 .7rem;}
+  .chapter-meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:var(--muted);}
+  .like-btn,.fav-btn{
+    display:inline-flex;align-items:center;gap:.3rem;
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.28rem .7rem;font-size:.8rem;cursor:pointer;font-family:inherit;
+    color:var(--ink-2);transition:all .18s;
+  }
+  .like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn.liked{background:#ffe9f1;border-color:var(--accent);color:var(--accent);font-weight:700;}
+  .fav-btn.faved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:700;}
+  .empty-tip{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0;}
+
+  /* 人物 */
+  .people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .person{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    overflow:hidden;display:flex;flex-direction:column;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .person:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .person img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .person .body{padding:1.2rem;flex:1;display:flex;flex-direction:column;}
+  .person h3{margin-bottom:.2rem;}
+  .person .role{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+  .person p{font-size:.92rem;color:var(--ink-2);}
+  .person .foot{margin-top:auto;display:flex;gap:.5rem;align-items:center;}
+
+  /* 时间线 */
+  .timeline{border-left:2px dashed #d9c6e6;margin-left:.6rem;padding-left:1.6rem;display:grid;gap:1.6rem;}
+  .tl-item{position:relative;}
+  .tl-item::before{
+    content:"";position:absolute;left:-2.06rem;top:.55rem;
+    width:12px;height:12px;border-radius:50%;background:var(--brand);
+    box-shadow:0 0 0 4px var(--brand-soft);
+  }
+  .tl-item h3{font-size:1.05rem;margin-bottom:.25rem;}
+  .tl-item span.when{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:1px;}
+  .tl-item p{font-size:.94rem;color:var(--ink-2);margin:.35rem 0 0;}
+
+  /* 评论区 */
+  .comment-box{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(1.2rem,3vw,2rem);
+  }
+  .comment{
+    display:flex;gap:.9rem;padding:1rem 0;border-bottom:1px dashed var(--line);
+  }
+  .comment:last-child{border-bottom:none;}
+  .avatar{
+    width:44px;height:44px;border-radius:50%;flex:none;
+    display:grid;place-items:center;font-weight:800;color:#fff;font-size:.95rem;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  }
+  .comment b{font-size:.92rem;}
+  .comment .time{font-size:.78rem;color:var(--muted);margin-left:.5rem;}
+  .comment p{font-size:.93rem;color:var(--ink-2);margin:.3rem 0 .5rem;}
+  .reply-toggle{
+    border:none;background:none;color:var(--brand);font-size:.83rem;cursor:pointer;
+    padding:0;font-family:inherit;text-decoration:underline;
+  }
+  .replies{
+    margin-top:.7rem;padding-left:.9rem;border-left:2px solid var(--brand-soft);
+    display:none;
+  }
+  .replies.open{display:block;}
+  .reply{font-size:.88rem;color:var(--ink-2);margin-bottom:.45rem;}
+  .reply b{color:var(--brand);}
+
+  /* FAQ */
+  .faq{display:grid;gap:.8rem;}
+  .faq-item{
+    background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  }
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1.05rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{background:var(--brand-soft);}
+  .faq-q .arrow{color:var(--brand);transition:transform .25s;}
+  .faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1.2rem;font-size:.94rem;color:var(--ink-2);
+  }
+  .faq-item.open .faq-a{max-height:320px;padding:0 1.2rem 1.1rem;}
+
+  /* 订阅 */
+  .subscribe{
+    background:linear-gradient(135deg,#4d2a63,#8a3fa6);
+    color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.8rem;align-items:center;
+  }
+  .subscribe h2{color:#fff;}
+  .subscribe p{color:#e8d9f4;margin-bottom:0;}
+  .sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .sub-form input{
+    flex:1 1 200px;min-width:0;padding:.75rem 1rem;border-radius:12px;
+    border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+    color:#fff;font-size:.95rem;font-family:inherit;
+  }
+  .sub-form input::placeholder{color:#dcc9ea;}
+  .sub-form input:focus{outline:2px solid #fff;outline-offset:1px;}
+  .sub-form .btn-primary{background:#fff;color:var(--brand);box-shadow:none;}
+
+  /* 页脚 */
+  footer{
+    background:#2a1b36;color:#cdbfd8;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+  footer a{color:#cdbfd8;font-size:.9rem;display:block;padding:.22rem 0;}
+  footer a:hover{color:#fff;text-decoration:underline;}
+  footer p{font-size:.88rem;margin-bottom:.5rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+    font-size:.82rem;color:#a797b8;text-align:center;
+  }
+
+  /* 工具：返回顶部 & toast */
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.4rem;z-index:70;
+    width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+    font-size:1.1rem;box-shadow:0 8px 22px rgba(110,50,150,.35);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#2a1b36;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.88rem;z-index:90;opacity:0;pointer-events:none;
+    transition:opacity .25s,transform .25s;white-space:nowrap;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+    .hero-art{order:-1;aspect-ratio:16/9;}
+    .grid-3,.people{grid-template-columns:repeat(2,1fr);}
+    .subscribe{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav{flex-wrap:wrap;padding:.6rem 0;}
+    .burger{display:block;}
+    .nav-links{
+      display:none;width:100%;flex-direction:column;gap:.2rem;
+      margin-left:0;padding:.6rem 0;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{width:100%;padding:.65rem .8rem;}
+    .stats{grid-template-columns:repeat(2,1fr);}
+    .grid-3,.people,.chapter-list{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    section{padding:2rem 0;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="势如水火 首页">势<span>如水火</span></a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">品牌简介</a>
+      <a href="#chapters">章节速览</a>
+      <a href="#cast">主要人物</a>
+      <a href="#timeline">连载动态</a>
+      <a href="#comments">读者评论</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">校园 h1v1 · 现代言情</span>
+        <h1>势如水火，<em>校园 H1v1</em> 的双向较量</h1>
+        <p class="lead">势如水火校园H1v1以一个真实而热烈的校园为背景，讲述两位性格截然不同的学生从针锋相对到彼此靠近的完整过程。每一次交锋都锋利，每一次沉默又都留有回声。这里收录章节更新、人物剖析、时间线动态与读者讨论，陪你完整读完这段势如水火的关系。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#chapters">查看章节速览</a>
+          <a class="btn btn-ghost" href="#cast">认识主角</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>128</b><span>已更新章节</span></div>
+          <div class="stat"><b>4.9</b><span>读者综合评分</span></div>
+          <div class="stat"><b>37.6万</b><span>累计阅读人次</span></div>
+          <div class="stat"><b>2,860</b><span>连载天数</span></div>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/seed/srsh-hero/900/680" alt="势如水火校园H1v1插画：紫调黄昏的校园教学楼与交错而立的两位主角" loading="eager" width="900" height="680">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌简介 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">ABOUT · 品牌简介</span>
+        <h2>为什么叫「势如水火」</h2>
+        <p>势如水火，从来不是形容两个人天生相斥，而是形容他们一旦相遇，便再也无法假装对方不存在。校园H1v1的叙事里，最有张力的情感往往不是瞬间爆发，而是日复一日的试探、对抗与缓慢的退让。本栏目围绕这一主题，梳理作品的气质、创作脉络与读者反馈。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚔</div>
+          <h3>对立的起点</h3>
+          <p>故事从一次座位调换与一场公开辩论开始。理科榜第一的林砚与文艺社骨干苏晚在同一间教室重新划分了彼此的边界，势如水火的站位由此确立。作者用大量日常细节铺垫对立，让每一次言语交锋都有可追溯的来处。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✎</div>
+          <h3>校园 H1v1 的写法</h3>
+          <p>势如水火校园H1v1坚持一对一的人物关系与单线叙事，避免支线喧宾夺主。全书节奏由课堂、午休、晚自习、寒假前夕四个时段推动，情感推进与校园作息高度同步，读起来像回到某一年真实的十一月。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☂</div>
+          <h3>克制的情绪</h3>
+          <p>作品很少直白抒情，情绪多藏在雨伞的倾斜角度、讲台边的一支粉笔、期末成绩单上的分数差里。正是这种克制，让势如水火的关系更耐读，也让读者的讨论有了大量可以反复回味的细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 章节速览 -->
+  <section id="chapters" style="background:linear-gradient(180deg,rgba(243,232,248,.55),transparent);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">CHAPTERS · 章节速览</span>
+        <h2>势如水火校园H1v1 精选章节</h2>
+        <p>下面按标签筛选了本书口碑较高的章节。你可以输入章节名或关键词进行前端过滤，也可以为喜欢的章节点亮「赞」并加入「收藏」。所有交互均为本地即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="searchInput" style="position:absolute;left:-9999px;">搜索章节</label>
+        <input id="searchInput" class="search-input" type="search" placeholder="搜索章节标题或关键词，例如：雨伞 / 期末 / 辩论" autocomplete="off">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="交锋" type="button">交锋</button>
+        <button class="chip" data-cat="日常" type="button">日常</button>
+        <button class="chip" data-cat="转折" type="button">转折</button>
+      </div>
+
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-cat="交锋">
+          <span class="no">第 03 章</span>
+          <h3>黑板前的第一句反驳</h3>
+          <p>林砚在讲台旁写下第三套解法，苏晚站在台下没有鼓掌。势如水火的第一次公开碰撞，从一支断掉的粉笔开始。</p>
+          <div class="chapter-meta">
+            <button class="like-btn" type="button" data-count="186">♡ <span>186</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span>1,240 阅读</span>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="日常">
+          <span class="no">第 12 章</span>
+          <h3>雨伞的倾斜角度</h3>
+          <p>放学后的突然降雨，一把伞被默默挪向另一侧。两人谁都没有提这件事，但伞面偏向的那十几厘米，被读者反复讨论。</p>
+          <div class="chapter-meta">
+            <button class="like-btn" type="button" data-count="243">♡ <span>243</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span>1,560 阅读</span>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="交锋">
+          <span class="no">第 21 章</span>
+          <h3>辩论赛的第四条论据</h3>
+          <p>校级辩论赛前夜，两人在资料室争论到熄灯。那份被推翻第四次的提纲，后来成了他们共同的秘密底稿。</p>
+          <div class="chapter-meta">
+            <button class="like-btn" type="button" data-count="201">♡ <span>201</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span>1,388 阅读</span>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="转折">
+          <span class="no">第 38 章</span>
+          <h3>期末成绩单上的两分</h3>
+          <p>排名公布那天，两人之间只差两分。苏晚把成绩单折了两折塞进抽屉，势如水火的胜负感第一次变得沉重。</p>
+          <div class="chapter-meta">
+            <button class="like-btn" type="button" data-count="322">♡ <span>322</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span>1,902 阅读</span>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="日常">
+          <span class="no">第 57 章</span>
+          <h3>文艺社的排练迟到</h3>
+          <p>排练厅的灯坏了半小时。黑暗里没人说话，只有翻谱子的沙沙声，让原本对立的关系多了一丝松动。</p>
+          <div class="chapter-meta">
+            <button class="like-btn" type="button" data-count="158">♡ <span>158</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span>1,056 阅读</span>
+          </div>
+        </article>
+
+        <article class="chapter" data-cat="转折">
+          <span class="no">第 74 章</span>
+          <h3>寒假前的最后一节晚自习</h3>
+          <p>教室里只剩两个人。炉边烤热的橘子、写满批注的错题本，以及一句始终没能问出口的话，共同收束了这一卷。</p>
+          <div class="chapter-meta">
+            <button class="like-btn" type="button" data-count="287">♡ <span>287</span></button>
+            <button class="fav-btn" type="button">☆ 收藏</button>
+            <span>1,764 阅读</span>
+          </div>
+        </article>
+
+        <p class="empty-tip" id="emptyTip" hidden>没有找到匹配的章节，换个关键词试试，比如「雨伞」「辩论」「期末」。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 人物 -->
+  <section id="cast">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">CAST · 主要人物</span>
+        <h2>把「势如水火」撑起来的两个人</h2>
+        <p>校园H1v1的魅力在于两个人足够立体，对峙才有重量。以下人物小传取自作品公开设定与读者共识，帮助你更快进入状态。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://picsum.photos/seed/srsh-linyan/700/440" alt="势如水火校园H1v1人物林砚：穿校服站在实验楼前的理科生形象" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="role">理科榜第一 · 林砚</span>
+            <h3>把答案算到小数点后四位</h3>
+            <p>话少、逻辑锐利，习惯用解题思路回应情绪。他并不擅长表达，却会在关键时刻站到最前面。面对苏晚的质疑，他从最初的针锋相对，逐渐学会尊重对方完全不同的一套判断方式。势如水火的张力，一半来自他不肯退让的认真。</p>
+            <div class="foot">
+              <button class="fav-btn" type="button">☆ 收藏人物</button>
+              <button class="like-btn" type="button" data-count="96">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://picsum.photos/seed/srsh-suwan/700/440" alt="势如水火校园H1v1人物苏晚：抱着一叠稿纸走在走廊上的文艺社成员" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="role">文艺社骨干 · 苏晚</span>
+            <h3>用一句话就能让辩论停摆</h3>
+            <p>敏感、直率，读很多诗，也写很多废稿。她讨厌被当成需要照顾的一方，因此在课堂上格外锋利。她对林砚的态度从明确的排斥，慢慢变成带着审慎的观察，这种变化正是势如水水的核心看点。</p>
+            <div class="foot">
+              <button class="fav-btn" type="button">☆ 收藏人物</button>
+              <button class="like-btn" type="button" data-count="112">♡ <span>112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="person">
+          <img src="https://picsum.photos/seed/srsh-chen/700/440" alt="势如水火校园H1v1配角陈见：戴眼镜的班主任站在教室门口" width="700" height="440" loading="lazy">
+          <div class="body">
+            <span class="role">班主任 · 陈见</span>
+            <h3>只在最要紧的时候开口</h3>
+            <p>看似疏离，其实把两个学生的变化都记在心里。他从不调解他们的对立，却总在关键节点推上一把，让势如水火的关系走向更真实的方向。这个配角的存在，让校园生活的底色更加可信。</p>
+            <div class="foot">
+              <button class="fav-btn" type="button">☆ 收藏人物</button>
+              <button class="like-btn" type="button" data-count="64">♡ <span>64</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 时间线 -->
+  <section id="timeline" style="background:linear-gradient(180deg,transparent,rgba(243,232,248,.6));">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">TIMELINE · 连载动态</span>
+        <h2>势如水火校园H1v1 近期更新记录</h2>
+        <p>连载节奏稳定，每逢周二、周五更新正文，月末附一篇作者手记。以下为最近一段时间的公开动态，方便读者追踪进度。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="when">2026 年 11 月 28 日</span>
+          <h3>第二卷收束，寒假前夜篇完结</h3>
+          <p>第 74 章上线，作者手记同步更新，补充了苏晚成绩单折痕这一细节的写作初衷。该章上线两天内讨论量突破四百条，成为本卷口碑最高的章节之一。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">2026 年 11 月 14 日</span>
+          <h3>人物设定集第一版发布</h3>
+          <p>公开林砚与苏晚的完整人物卡片，包含兴趣、口头禅与关键道具说明。设定集发布后，读者对「雨伞」与「粉笔」两件道具的讨论持续升温，形成势如水火的标志性意象。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">2026 年 10 月 30 日</span>
+          <h3>校园 H1v1 专题访谈上线</h3>
+          <p>围绕一对一叙事结构的写作方法进行了一次长访谈，讨论了如何在有限的校园场景里保持节奏张力，以及为什么坚持不加入多余支线。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">2026 年 10 月 12 日</span>
+          <h3>读者共创书单开放投稿</h3>
+          <p>开放「势如水火」同题材书单投稿入口，收到来自读者的一百二十余份推荐。经编辑整理后，精选二十本进入站内参考书目，供新读者延伸阅读。</p>
+        </div>
+        <div class="tl-item">
+          <span class="when">2026 年 9 月 26 日</span>
+          <h3>第一卷重排版上线</h3>
+          <p>对前三十章进行文字精修，统一时间线表述并补充三处伏笔呼应。重排版上线后，新读者留存的评论明显增多，许多读者表示第一次读时忽略了雨伞那一章的作用。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="comments">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">COMMENTS · 读者评论</span>
+        <h2>他们这样读校园H1v1</h2>
+        <p>点击「查看回复」可展开楼中楼讨论，展开后按钮文案会同步变化。所有讨论围绕势如水火的人物关系与校园日常展开。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">青</div>
+          <div>
+            <b>青色雨伞</b><span class="time">2026-11-30</span>
+            <p>雨伞那一章我读了三遍。势如水火的关系不靠告白推进，靠的是这种十几厘米的退让，特别真实。看到后面再回头，才发现前面每一句争吵都在铺垫。</p>
+            <button class="reply-toggle" type="button" aria-expanded="false">查看回复（2）</button>
+            <div class="replies">
+              <p class="reply"><b>晚风记事：</b>同感，那把伞后来还出现在第 74 章的联想里，前后呼应得很好。</p>
+              <p class="reply"><b>坐标 302：</b>我更在意苏晚当时退半步的动作，那个细节说明她其实已经动摇了。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">数</div>
+          <div>
+            <b>数学课代表</b><span class="time">2026-11-22</span>
+            <p>作为校园H1v1，这本书最难得的是双方都没有为了推进关系而降智。林砚的反驳站得住，苏晚的质疑也站得住，势如水火才真的像水火。</p>
+            <button class="reply-toggle" type="button" aria-expanded="false">查看回复（1）</button>
+            <div class="replies">
+              <p class="reply"><b>纸页折痕：</b>是的，辩论赛那段我甚至做了笔记，论据写得比我自己的论文还清楚。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">枇</div>
+          <div>
+            <b>枇杷果酱</b><span class="time">2026-11-09</span>
+            <p>很想知道陈见老师视角下的故事。他每次出现的时机都太巧了，像在等这两个人自己走到某个位置。这个配角写得很不落俗套，希望后面能有番外。</p>
+            <button class="reply-toggle" type="button" aria-expanded="false">查看回复（1）</button>
+            <div class="replies">
+              <p class="reply"><b>晚风记事：</b>同意，他从不替主角做决定，只是把门留着，这个处理很克制。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">二</div>
+          <div>
+            <b>二食堂常客</b><span class="time">2026-10-28</span>
+            <p>期末成绩单只差两分那段，第一次让我觉得势如水火的比喻里也藏着温柔。胜负心一旦掺进在意，味道就完全不一样了，这段写得很有分寸。</p>
+            <button class="reply-toggle" type="button" aria-expanded="false">查看回复（1）</button>
+            <div class="replies">
+              <p class="reply"><b>坐标 302：</b>那两分后来提过好几次，也算是一条暗线了。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:linear-gradient(180deg,rgba(243,232,248,.55),transparent);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ · 常见问答</span>
+        <h2>关于势如水火校园H1v1 的常见问题</h2>
+        <p>点击问题即可展开或收起答案，同一时间可展开多条。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「校园 H1v1」在这里具体指什么？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>指的是以校园为背景、采用一对一人物关系推进的单线叙事形式。本书只有林砚与苏晚这一对核心关系，所有情节都服务于这条主线，不设额外感情支线，因此读者的注意力可以完全集中在两人势如水火的互动上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">章节更新频率是怎样的？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>常规更新时间为每周二与每周五，月末会追加一篇作者手记，内容多为写作过程中被删改的段落与设定说明。遇考试季或节假日会提前在站内公告，更新节奏不会中断超过一周。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新读者应该从哪一章开始读？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>建议按卷顺序阅读。第一卷确立对立关系，第二卷开始出现微妙变化，寒假前夜篇是明显的阶段总结。若时间有限，可先读第 03 章、第 12 章与第 38 章，这三章分别对应交锋、日常与转折三种节奏，能较快把握全书气质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">人物与情节是否基于真实事件？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>故事为虚构创作。不过作品在校园作息、课程安排与考试节奏上参考了大量真实的高中生活细节，因此读起来具有较强的现场感。人物性格则取自多种生活原型的综合提炼。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能否参与书单推荐与内容投稿？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>可以。站内定期开放读者推荐入口，欢迎推荐同题材作品或撰写人物短评。经编辑团队筛选后，优秀内容会出现在专题页与月度推荐中，并标注推荐人署名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅势如水火更新提醒</h2>
+          <p>输入常用邮箱，章节更新与作者手记发布时会收到提醒。我们只发送与势如水火校园H1v1相关的内容，不会用于其他用途。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="subEmail" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="你的邮箱地址" autocomplete="email">
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <h3>势如水火</h3>
+      <p>势如水火校园H1v1品牌站，专注校园言情H1v1小说的章节更新、人物设定、连载动态与读者讨论。我们相信一盏灯、一句话、一场雨就能说明很多事。</p>
+      <p>内容为虚构创作，仅用于阅读与交流。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <a href="#intro">品牌简介</a>
+      <a href="#chapters">章节速览</a>
+      <a href="#cast">主要人物</a>
+      <a href="#timeline">连载动态</a>
+    </div>
+    <div>
+      <h3>读者服务</h3>
+      <a href="#comments">读者评论</a>
+      <a href="#faq">常见问答</a>
+      <a href="#top">回到顶部</a>
+      <a href="#chapters">收藏章节</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    © 2026 势如水火 · 校园H1v1 阅读与交流平台 · 内容均为虚构创作
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给同好');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('#chapterList .chapter'));
+  var tip = document.getElementById('emptyTip');
+  var activeCat = 'all';
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(ch){
+      var cat = ch.getAttribute('data-cat');
+      var text = ch.textContent.toLowerCase();
+      var matchCat = (activeCat === 'all' || cat === activeCat);
+      var matchText = (!q || text.indexOf(q) !== -1);
+      var ok = matchCat && matchText;
+      ch.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    tip.hidden = visible !== 0;
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      span.textContent = liked ? (base + 1) : base;
+      btn.firstChild.textContent = liked ? '♥ ' : '♡ ';
+      if(liked) showToast('已点赞，感谢你的支持');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      var faved = btn.classList.toggle('faved');
+      if(btn.textContent.indexOf('栏') === -1 && btn.textContent.indexOf('人物') === -1){
+        btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      }else{
+        btn.textContent = faved ? '★ 已收藏' : (btn.textContent.indexOf('人物') !== -1 ? '☆ 收藏人物' : '☆ 收藏');
+      }
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 评论展开 */
+  document.querySelectorAll('.reply-toggle').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var replies = btn.nextElementSibling;
+      var open = replies.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var countMatch = btn.textContent.match(/（(\d+)）/);
+      var count = countMatch ? countMatch[1] : '';
+      btn.textContent = (open ? '收起回复' : '查看回复') + (count ? '（' + count + '）' : '');
+    });
+  });
+
+  /* FAQ 展开 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('subEmail');
+    var val = (input.value || '').trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(val)){
+      showToast('请输入有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    showToast('订阅成功，更新提醒已开启');
+    input.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
